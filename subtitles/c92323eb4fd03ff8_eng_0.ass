@@ -1,0 +1,348 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:30.21,0:00:32.45,Default,,0,0,0,,LOOKS LIKE WE FOUND OUT\NWHY COMMUNICATION RELAYS
+Dialogue: 0,0:00:32.53,0:00:34.45,Default,,0,0,0,,FROM THIS SPACE STATION\NHAVE STOPPED.
+Dialogue: 0,0:00:34.61,0:00:36.37,Default,,0,0,0,,EVERYTHING HAS BEEN DESTROYED.
+Dialogue: 0,0:00:40.25,0:00:41.01,Default,,0,0,0,,I KNEW IT.
+Dialogue: 0,0:00:41.33,0:00:43.57,Default,,0,0,0,,WE'VE GOT A MALFUNCTIONING\NBIFURCATING DILATOR.
+Dialogue: 0,0:00:43.73,0:00:46.13,Default,,0,0,0,,YEAH. THAT WAS MY FIRST GUESS.
+Dialogue: 0,0:00:46.29,0:00:49.21,Default,,0,0,0,,-CAN YOU FIX IT?\N-NO PROBLEM.
+Dialogue: 0,0:00:51.21,0:00:53.89,Default,,0,0,0,,I'VE JUST GOT TO CROSS THE CONJOINING\NWIRES WITH THE TRANSISTOR COUPLETS,
+Dialogue: 0,0:00:54.05,0:00:55.65,Default,,0,0,0,,CONNECT THE OSCILLATOR\NTO THE MAIN DATA PORT,
+Dialogue: 0,0:00:55.81,0:00:57.05,Default,,0,0,0,,AND WE'RE GOOD TO GO.
+Dialogue: 0,0:00:57.41,0:00:59.49,Default,,0,0,0,,CAN'T HE EVER\NJUST SPEAK ENGLISH?
+Dialogue: 0,0:01:01.21,0:01:02.65,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:01:03.05,0:01:05.69,Default,,0,0,0,,SHE'S PURRING LIKE A KITTEN.\NLET'S GO.
+Dialogue: 0,0:01:08.89,0:01:11.29,Default,,0,0,0,,WHY WOULD SOMEBODY TRASH\NTHE COMMUNICATIONS STATION?
+Dialogue: 0,0:01:11.45,0:01:12.69,Default,,0,0,0,,[SPLASH]
+Dialogue: 0,0:01:12.85,0:01:15.97,Default,,0,0,0,,NOT SOMEBODY. SOMETHING.
+Dialogue: 0,0:01:16.13,0:01:17.37,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:01:20.73,0:01:22.41,Default,,0,0,0,,UH! WAAH!
+Dialogue: 0,0:01:22.57,0:01:23.81,Default,,0,0,0,,YAAH!
+Dialogue: 0,0:01:24.25,0:01:26.33,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:26.73,0:01:27.53,Default,,0,0,0,,OH!
+Dialogue: 0,0:01:28.33,0:01:29.61,Default,,0,0,0,,RRGH! AAH!
+Dialogue: 0,0:01:32.17,0:01:33.33,Default,,0,0,0,,[ROARING STOPS]
+Dialogue: 0,0:01:35.53,0:01:37.33,Default,,0,0,0,,WHAT WAS THAT THING?
+Dialogue: 0,0:01:42.77,0:01:46.97,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:01:47.25,0:01:48.13,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:01:52.81,0:01:53.81,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:03.93,0:02:05.85,Default,,0,0,0,,{\i1}IJ' TEEN TITANS, GO! IJ'{\i0}
+Dialogue: 0,0:02:12.33,0:02:13.25,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:17.93,0:02:18.85,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:29.05,0:02:31.21,Default,,0,0,0,,{\i1}IJ' TEEN TITANS, GO! IJ'{\i0}
+Dialogue: 0,0:02:32.85,0:02:34.73,Default,,0,0,0,,{\i1}IJ' 1, 2, 3, 4, GO! N'{\i0}
+Dialogue: 0,0:02:34.93,0:02:36.05,Default,,0,0,0,,{\i1}TEEN TITANS!{\i0}
+Dialogue: 0,0:02:40.21,0:02:41.85,Default,,0,0,0,,[GROWL]
+Dialogue: 0,0:02:42.09,0:02:43.37,Default,,0,0,0,,TITANS, GO!
+Dialogue: 0,0:02:43.97,0:02:45.17,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:02:52.21,0:02:53.77,Default,,0,0,0,,RAAGH!
+Dialogue: 0,0:03:00.49,0:03:01.85,Default,,0,0,0,,RAAGH!
+Dialogue: 0,0:03:06.57,0:03:08.57,Default,,0,0,0,,WE'VE GOT TO STOP IT\NBEFORE IT SCREAMS AGAIN.
+Dialogue: 0,0:03:09.73,0:03:10.69,Default,,0,0,0,,HAH!
+Dialogue: 0,0:03:19.97,0:03:21.41,Default,,0,0,0,,STARFIRE! WATCH OUT!
+Dialogue: 0,0:03:22.13,0:03:22.85,Default,,0,0,0,,HUH!
+Dialogue: 0,0:03:30.09,0:03:31.05,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:03:31.65,0:03:32.41,Default,,0,0,0,,AAH!
+Dialogue: 0,0:03:34.53,0:03:36.93,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:03:54.57,0:03:55.49,Default,,0,0,0,,GOOD JOB.
+Dialogue: 0,0:03:55.65,0:03:56.93,Default,,0,0,0,,-SWEET.\N-NICE.
+Dialogue: 0,0:03:58.01,0:03:59.57,Default,,0,0,0,,GREAT WORK, STARFIRE.
+Dialogue: 0,0:04:00.01,0:04:02.57,Default,,0,0,0,,I COULD NOT HAVE DONE IT\NWITHOUT YOUR ASSISTANCE.
+Dialogue: 0,0:04:02.73,0:04:03.45,Default,,0,0,0,,UH!
+Dialogue: 0,0:04:04.37,0:04:06.05,Default,,0,0,0,,UH, NICE ARM.
+Dialogue: 0,0:04:06.49,0:04:09.57,Default,,0,0,0,,I, TOO, ADMIRE\NYOUR ABUNDANT LIMB STRENGTH.
+Dialogue: 0,0:04:10.05,0:04:12.45,Default,,0,0,0,,LET'S GO,\NUNLESS YOU WANT TO STAY HERE
+Dialogue: 0,0:04:12.61,0:04:14.45,Default,,0,0,0,,GOOFING AROUND\NWITH YOUR GIRLFRIEND.
+Dialogue: 0,0:04:19.09,0:04:20.93,Default,,0,0,0,,[PANTING]
+Dialogue: 0,0:04:23.25,0:04:25.61,Default,,0,0,0,,OK. SHE'S NOT MY GIRLFRIEND!
+Dialogue: 0,0:04:27.57,0:04:29.49,Default,,0,0,0,,I AM NOT YOUR FRIEND?
+Dialogue: 0,0:04:30.37,0:04:31.37,Default,,0,0,0,,UH...
+Dialogue: 0,0:04:31.53,0:04:33.29,Default,,0,0,0,,[RUMBUNG]
+Dialogue: 0,0:04:33.41,0:04:35.65,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:04:37.81,0:04:39.21,Default,,0,0,0,,I AM NOT A GIRL?
+Dialogue: 0,0:04:39.69,0:04:41.09,Default,,0,0,0,,MAYBE THIS\NISN'T THE BEST TIME.
+Dialogue: 0,0:04:42.49,0:04:46.05,Default,,0,0,0,,IF I AM NOT YOUR GIRLFRIEND,\NTHEN WHAT AMI?
+Dialogue: 0,0:04:46.21,0:04:49.61,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:04:52.05,0:04:53.49,Default,,0,0,0,,SHE'S GONNA BLOW!
+Dialogue: 0,0:04:57.41,0:04:58.41,Default,,0,0,0,,TITANS, RUN!
+Dialogue: 0,0:05:10.93,0:05:11.93,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:05:12.05,0:05:13.93,Default,,0,0,0,,-AAH!\N-AAH!
+Dialogue: 0,0:05:16.57,0:05:18.89,Default,,0,0,0,,-ROBIN!\N-GET OUT OF HERE!
+Dialogue: 0,0:05:30.05,0:05:32.29,Default,,0,0,0,,-ROBIN, MAY I--\N-GIVE ME SPACE!
+Dialogue: 0,0:05:36.97,0:05:38.25,Default,,0,0,0,,BRACE YOURSELVES!
+Dialogue: 0,0:05:49.45,0:05:51.41,Default,,0,0,0,,AAH!
+Dialogue: 0,0:06:01.09,0:06:03.33,Default,,0,0,0,,{\i1}-[ROBIN] IS EVERYONE OK?\N-UHH...{\i0}
+Dialogue: 0,0:06:03.61,0:06:05.57,Default,,0,0,0,,UH, DEFINE "OK."
+Dialogue: 0,0:06:09.37,0:06:11.17,Default,,0,0,0,,THIS THING\NJUST WON'T TAKE A HINT.
+Dialogue: 0,0:06:15.69,0:06:18.25,Default,,0,0,0,,I THINK WE CAN SHAKE IT.\NDON'T SEPARATE.
+Dialogue: 0,0:06:18.41,0:06:20.57,Default,,0,0,0,,I REPEAT, DON'T SEPARATE.
+Dialogue: 0,0:06:20.69,0:06:22.89,Default,,0,0,0,,I REPEAT, DON'T SEPARATE.
+Dialogue: 0,0:06:23.05,0:06:24.89,Default,,0,0,0,,{\i1}IREPEA T, [STATIC] SEPARATE.{\i0}
+Dialogue: 0,0:06:26.41,0:06:27.21,Default,,0,0,0,,AS YOU WISH.
+Dialogue: 0,0:06:27.45,0:06:28.37,Default,,0,0,0,,[BEEP]
+Dialogue: 0,0:06:33.33,0:06:34.65,Default,,0,0,0,,NO!
+Dialogue: 0,0:06:47.45,0:06:50.05,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:07:10.61,0:07:13.73,Default,,0,0,0,,TITANS, COME IN.\NARE YOU ALL RIGHT? TITANS?
+Dialogue: 0,0:07:14.05,0:07:15.77,Default,,0,0,0,,[STATIC]
+Dialogue: 0,0:07:20.45,0:07:21.53,Default,,0,0,0,,CYBORG?
+Dialogue: 0,0:07:22.29,0:07:24.97,Default,,0,0,0,,BEAST BOY! RAVEN!
+Dialogue: 0,0:07:29.33,0:07:31.25,Default,,0,0,0,,STARFIRE!
+Dialogue: 0,0:07:47.65,0:07:48.29,Default,,0,0,0,,[SNIFFING]
+Dialogue: 0,0:07:48.45,0:07:49.65,Default,,0,0,0,,EWW!
+Dialogue: 0,0:07:49.81,0:07:50.81,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:07:56.13,0:07:58.01,Default,,0,0,0,,[WHIRRING]
+Dialogue: 0,0:07:59.33,0:08:00.37,Default,,0,0,0,,HUH?
+Dialogue: 0,0:08:01.17,0:08:03.33,Default,,0,0,0,,CYBORG! DUDE, AM I GLAD TO SEE--
+Dialogue: 0,0:08:04.41,0:08:05.05,Default,,0,0,0,,YAAH!
+Dialogue: 0,0:08:05.77,0:08:07.89,Default,,0,0,0,,CYBORG, WHAT HAPPENED TO YOU?
+Dialogue: 0,0:08:08.13,0:08:10.01,Default,,0,0,0,,I'M GONNA MISS YOU, BUDDY.
+Dialogue: 0,0:08:10.17,0:08:13.97,Default,,0,0,0,,I KNOW I NEVER TOLD YOU THIS,\NBUT YOU WERE MY BEST FRIEND.
+Dialogue: 0,0:08:14.53,0:08:15.73,Default,,0,0,0,,YO! BEAST BOY!
+Dialogue: 0,0:08:15.89,0:08:18.33,Default,,0,0,0,,-AAH!\N-I'M OVER HERE.
+Dialogue: 0,0:08:22.05,0:08:24.33,Default,,0,0,0,,AAH! YOU'RE JUST A HEAD!
+Dialogue: 0,0:08:24.49,0:08:27.93,Default,,0,0,0,,I'M ALL RIGHT.\NJUST SOME ASSEMBLY REQUIRED.
+Dialogue: 0,0:08:28.09,0:08:30.49,Default,,0,0,0,,NOW, GET A GRIP ON YOUR\NGREEN BUTT AND DIG ME OUT.
+Dialogue: 0,0:08:31.09,0:08:32.01,Default,,0,0,0,,OHH.
+Dialogue: 0,0:08:41.85,0:08:43.25,Default,,0,0,0,,UHH...
+Dialogue: 0,0:08:44.61,0:08:46.33,Default,,0,0,0,,[CHATTERING IN ALIEN LANGUAGE]
+Dialogue: 0,0:08:47.01,0:08:49.61,Default,,0,0,0,,OK. YOU HAVE ME OUTNUMBERED...
+Dialogue: 0,0:08:52.57,0:08:54.81,Default,,0,0,0,,BUT I HAVE YOU OUTSIZED.
+Dialogue: 0,0:08:55.05,0:08:55.85,Default,,0,0,0,,WEIRD.
+Dialogue: 0,0:08:56.37,0:08:57.61,Default,,0,0,0,,[ALIENS]\NWEIRD.
+Dialogue: 0,0:08:57.85,0:08:59.25,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:09:12.17,0:09:13.25,Default,,0,0,0,,STARFIRE!
+Dialogue: 0,0:09:19.61,0:09:20.85,Default,,0,0,0,,STARFIRE--AAH!
+Dialogue: 0,0:09:21.85,0:09:23.45,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:09:28.29,0:09:30.09,Default,,0,0,0,,HUH! AH!
+Dialogue: 0,0:09:30.25,0:09:32.21,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:09:32.61,0:09:34.49,Default,,0,0,0,,WHAT DID YOU DO TO STARFIRE?
+Dialogue: 0,0:09:45.21,0:09:46.17,Default,,0,0,0,,AAH!
+Dialogue: 0,0:09:53.21,0:09:54.37,Default,,0,0,0,,RRYAH!
+Dialogue: 0,0:09:54.53,0:09:56.65,Default,,0,0,0,,UH! UH!
+Dialogue: 0,0:10:00.49,0:10:02.17,Default,,0,0,0,,AAH! UH!
+Dialogue: 0,0:10:07.81,0:10:08.61,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:10:09.13,0:10:10.37,Default,,0,0,0,,UH!
+Dialogue: 0,0:10:14.21,0:10:15.85,Default,,0,0,0,,UHH...UH...
+Dialogue: 0,0:10:18.93,0:10:20.13,Default,,0,0,0,,STARFIRE!
+Dialogue: 0,0:10:21.21,0:10:22.21,Default,,0,0,0,,YOU'RE ALL RIGHT!
+Dialogue: 0,0:10:22.45,0:10:24.45,Default,,0,0,0,,GREETINGS TO YOU,\NFELLOW TITAN ROBIN.
+Dialogue: 0,0:10:24.61,0:10:26.57,Default,,0,0,0,,TO SEE YOU UNHARMED\NIS SATISFYING.
+Dialogue: 0,0:10:27.57,0:10:28.37,Default,,0,0,0,,STARFIRE?
+Dialogue: 0,0:10:28.77,0:10:31.37,Default,,0,0,0,,WE SHOULD MAKE WITH THE HASTE\NTO FIND THE OTHERS.
+Dialogue: 0,0:10:31.81,0:10:33.25,Default,,0,0,0,,WHAT'S WRONG WITH YOU?
+Dialogue: 0,0:10:34.93,0:10:36.17,Default,,0,0,0,,HMPH.
+Dialogue: 0,0:10:43.09,0:10:44.97,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:10:47.13,0:10:48.41,Default,,0,0,0,,OHH...
+Dialogue: 0,0:10:48.85,0:10:50.29,Default,,0,0,0,,OVER THERE! OW!
+Dialogue: 0,0:10:50.45,0:10:52.77,Default,,0,0,0,,AW, MAN,\NYOU GOT TO FIND MY HANDS.
+Dialogue: 0,0:10:54.49,0:10:56.01,Default,,0,0,0,,-SWEET.\N-YOU FOUND THEM?
+Dialogue: 0,0:10:56.17,0:10:59.49,Default,,0,0,0,,NOPE, BUT I FOUND\NTHIS COOL ROUND THINGAMAJIG.
+Dialogue: 0,0:11:00.29,0:11:01.61,Default,,0,0,0,,IT'S NOT A THINGAMAJIG.
+Dialogue: 0,0:11:01.77,0:11:04.33,Default,,0,0,0,,IT'S A THERMAL COUPLER REQUIRED\NFOR SONIC STABILIZATION,
+Dialogue: 0,0:11:04.49,0:11:06.25,Default,,0,0,0,,AND IT'S NOT ROUND,\NIT'S OCTAGONAL.
+Dialogue: 0,0:11:06.81,0:11:08.37,Default,,0,0,0,,LOOKS LIKE A SHINY DOUGHNUT.
+Dialogue: 0,0:11:08.53,0:11:10.57,Default,,0,0,0,,HEY, DO YOU THINK THERE'S\NA DOUGHNUT SHOP ON THIS PLANET?
+Dialogue: 0,0:11:10.73,0:11:12.93,Default,,0,0,0,,YUM NUM NUM...
+Dialogue: 0,0:11:13.69,0:11:14.53,Default,,0,0,0,,FOCUS.
+Dialogue: 0,0:11:14.69,0:11:17.25,Default,,0,0,0,,IF YOU CAN'T FIND MY HANDS,\NYOU'RE GONNA HAVE TO BE MY HANDS
+Dialogue: 0,0:11:17.41,0:11:18.57,Default,,0,0,0,,AND HELP ME REBUILD.
+Dialogue: 0,0:11:18.77,0:11:20.09,Default,,0,0,0,,NO PROBLEMO.
+Dialogue: 0,0:11:20.25,0:11:23.29,Default,,0,0,0,,I ONCE PUT TOGETHER A BICYCLE--\N10-SPEED.
+Dialogue: 0,0:11:23.85,0:11:25.09,Default,,0,0,0,,OHH...
+Dialogue: 0,0:11:26.05,0:11:27.57,Default,,0,0,0,,OH! UH!
+Dialogue: 0,0:11:28.21,0:11:29.33,Default,,0,0,0,,00H!
+Dialogue: 0,0:11:30.77,0:11:32.33,Default,,0,0,0,,AAH! WAIT! I HAVEN'T EXPLAINED--
+Dialogue: 0,0:11:32.49,0:11:34.97,Default,,0,0,0,,OOH! OW! AAH!\NTHAT DOESN'T GO THERE!
+Dialogue: 0,0:11:35.13,0:11:36.65,Default,,0,0,0,,STOP! WHAT ARE YOU DOING?
+Dialogue: 0,0:11:37.41,0:11:38.49,Default,,0,0,0,,{\i1}N' TA DA N'{\i0}
+Dialogue: 0,0:11:40.13,0:11:41.57,Default,,0,0,0,,UM, DID I GET IT RIGHT?
+Dialogue: 0,0:11:41.73,0:11:43.49,Default,,0,0,0,,DOES THIS LOOK RIGHT TO YOU?
+Dialogue: 0,0:11:43.61,0:11:44.97,Default,,0,0,0,,UH...
+Dialogue: 0,0:11:46.57,0:11:47.73,Default,,0,0,0,,AAH!
+Dialogue: 0,0:11:47.89,0:11:49.93,Default,,0,0,0,,[JACKHAMMER CLANGS]
+Dialogue: 0,0:11:52.73,0:11:54.01,Default,,0,0,0,,WHAT IS THE MATTER WITH YOU?
+Dialogue: 0,0:11:54.17,0:11:56.21,Default,,0,0,0,,DO YOU EVEN HAVE\NOPPOSABLE THUMBS?
+Dialogue: 0,0:11:56.37,0:11:57.61,Default,,0,0,0,,MOST OF THE TIME.
+Dialogue: 0,0:12:07.81,0:12:09.61,Default,,0,0,0,,OK. I'LL MAKE THIS SIMPLE.
+Dialogue: 0,0:12:10.01,0:12:11.65,Default,,0,0,0,,LET'S START BY ATTACHING\NTHE THERMAL COUPLER
+Dialogue: 0,0:12:11.81,0:12:13.97,Default,,0,0,0,,TO THE VOLT RELAY METER.
+Dialogue: 0,0:12:17.21,0:12:20.69,Default,,0,0,0,,UH, CAN YOU MAKE IT\NMORE SIMPLER?
+Dialogue: 0,0:12:21.29,0:12:22.57,Default,,0,0,0,,[SIGH]
+Dialogue: 0,0:12:25.29,0:12:27.33,Default,,0,0,0,,I HAVE TO GO FIND MY FRIENDS.
+Dialogue: 0,0:12:27.77,0:12:28.97,Default,,0,0,0,,[ALIENS]\NFRIENDS!
+Dialogue: 0,0:12:29.37,0:12:30.97,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:12:31.61,0:12:34.41,Default,,0,0,0,,HEH. CUTE. SHOO!
+Dialogue: 0,0:12:34.89,0:12:36.09,Default,,0,0,0,,[AUENS]\NSHO0!
+Dialogue: 0,0:12:36.25,0:12:37.69,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:12:38.73,0:12:40.85,Default,,0,0,0,,UH! HEY! STOP THAT.
+Dialogue: 0,0:12:41.05,0:12:42.25,Default,,0,0,0,,[ALIENS]\NSTOP THAT.
+Dialogue: 0,0:12:42.65,0:12:44.01,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:12:44.41,0:12:45.81,Default,,0,0,0,,I'M NOT JOKING.
+Dialogue: 0,0:12:46.17,0:12:47.21,Default,,0,0,0,,[ALIENS]\NJOKING.
+Dialogue: 0,0:12:47.65,0:12:48.85,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:12:49.37,0:12:51.01,Default,,0,0,0,,I TRIED TO BE NICE.
+Dialogue: 0,0:12:51.61,0:12:53.45,Default,,0,0,0,,{\i1}AZARA TH, METRION--UGH!{\i0}
+Dialogue: 0,0:12:53.97,0:12:55.53,Default,,0,0,0,,DON'T! GO AWAY.
+Dialogue: 0,0:12:56.01,0:12:57.57,Default,,0,0,0,,[ALIENS]\NDON'T so AWAY.
+Dialogue: 0,0:12:57.85,0:12:59.53,Default,,0,0,0,,DON'T GO AWAY.
+Dialogue: 0,0:12:59.69,0:13:01.33,Default,,0,0,0,,DON'T GO AWAY.
+Dialogue: 0,0:13:01.49,0:13:03.49,Default,,0,0,0,,-SHA LA!\N-[GROANS]
+Dialogue: 0,0:13:07.33,0:13:09.09,Default,,0,0,0,,STARFIRE, WAIT UP.
+Dialogue: 0,0:13:12.85,0:13:15.49,Default,,0,0,0,,STAR, WHY DO YOU KEEP\NRUNNING AWAY FROM ME?
+Dialogue: 0,0:13:17.53,0:13:19.41,Default,,0,0,0,,I AM GIVING YOU THE SPACE.
+Dialogue: 0,0:13:19.57,0:13:21.53,Default,,0,0,0,,IS THAT NOT WHAT YOU REQUIRE?
+Dialogue: 0,0:13:26.45,0:13:28.21,Default,,0,0,0,,YOU'RE STILL THINKING\NABOUT THAT?
+Dialogue: 0,0:13:28.37,0:13:31.33,Default,,0,0,0,,STARFIRE, WE'RE STRANDED\NON A HOSTILE ALIEN PLANET.
+Dialogue: 0,0:13:31.89,0:13:32.77,Default,,0,0,0,,I KNOW.
+Dialogue: 0,0:13:32.89,0:13:35.17,Default,,0,0,0,,DID YOU HOPE THE PERILOUS\NSPACE STATION EXPLOSION
+Dialogue: 0,0:13:35.33,0:13:36.65,Default,,0,0,0,,FOLLOWED BY OUR\NCALAMITOUS CRASH,
+Dialogue: 0,0:13:36.81,0:13:38.69,Default,,0,0,0,,THEN COMBAT\NWITH THE HORRIBLE SLUG CREATURE
+Dialogue: 0,0:13:38.85,0:13:39.85,Default,,0,0,0,,WOULD MAKE ME FORGET?
+Dialogue: 0,0:13:40.45,0:13:42.13,Default,,0,0,0,,UH, YES.
+Dialogue: 0,0:13:42.93,0:13:43.81,Default,,0,0,0,,HMPH.
+Dialogue: 0,0:13:45.05,0:13:46.57,Default,,0,0,0,,PERHAPS WE WOULD\NHAVE MORE SUCCESS
+Dialogue: 0,0:13:46.73,0:13:48.69,Default,,0,0,0,,IF YOU SEARCHED\NTHE LEFT HALF OF THE PLANET
+Dialogue: 0,0:13:48.81,0:13:50.57,Default,,0,0,0,,AND I SEARCHED THE RIGHT.
+Dialogue: 0,0:13:51.97,0:13:53.41,Default,,0,0,0,,I DON'T WANT TO SPLIT UP.
+Dialogue: 0,0:13:54.57,0:13:57.05,Default,,0,0,0,,LOOK. WILL YOU PLEASE JUST STOP\NAND TALK TO ME?
+Dialogue: 0,0:13:57.61,0:13:59.69,Default,,0,0,0,,SO YOU ARE NOW\NPREPARED TO EXPLAIN
+Dialogue: 0,0:13:59.85,0:14:02.17,Default,,0,0,0,,WHY I AM NEITHER\NA GIRL NOR YOUR FRIEND?
+Dialogue: 0,0:14:04.21,0:14:06.37,Default,,0,0,0,,UH, WELL...
+Dialogue: 0,0:14:06.53,0:14:09.13,Default,,0,0,0,,IT APPEARS THAT THE GRISHNIK\NHAS GOT YOUR TONGUE.
+Dialogue: 0,0:14:10.13,0:14:11.25,Default,,0,0,0,,[SIGH]
+Dialogue: 0,0:14:11.41,0:14:14.17,Default,,0,0,0,,I SHOULD HAVE LET THAT SLUG\NEAT ME WHEN I HAD THE CHANCE.
+Dialogue: 0,0:14:16.01,0:14:18.01,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:14:22.21,0:14:24.57,Default,,0,0,0,,ONE FULLY ASSEMBLED CYBORG.
+Dialogue: 0,0:14:25.05,0:14:26.61,Default,,0,0,0,,WELL, ALMOST.
+Dialogue: 0,0:14:26.77,0:14:28.77,Default,,0,0,0,,LET'S TRY TO GET\NTHE T-SHIP FLYING.
+Dialogue: 0,0:14:28.89,0:14:30.65,Default,,0,0,0,,FIRST, INTERLOCK THE TWO PODS.
+Dialogue: 0,0:14:30.89,0:14:32.85,Default,,0,0,0,,[WIND BLOWS]
+Dialogue: 0,0:14:33.21,0:14:34.21,Default,,0,0,0,,ROLL THEM BACK TOGETHER.
+Dialogue: 0,0:14:43.13,0:14:44.97,Default,,0,0,0,,AAH.
+Dialogue: 0,0:14:45.93,0:14:48.09,Default,,0,0,0,,NOW CAREFULLY TAKE OUT\NTHE CONFIGURATION DISK.
+Dialogue: 0,0:14:52.65,0:14:55.13,Default,,0,0,0,,YOU MEAN THE THINGY THAT LOOKS\NLIKE A PIZZA WITH EYEBALLS?
+Dialogue: 0,0:14:55.53,0:14:58.05,Default,,0,0,0,,WHY CAN'T YOU JUST CALL IT\NA CONFIGURATION DISK?
+Dialogue: 0,0:14:58.21,0:15:00.65,Default,,0,0,0,,WHY CAN'T YOU JUST CALL IT\NAN EYEBALL PIZZA THINGY?
+Dialogue: 0,0:15:01.33,0:15:02.45,Default,,0,0,0,,OHH...
+Dialogue: 0,0:15:03.53,0:15:06.81,Default,,0,0,0,,[BUBBLING]
+Dialogue: 0,0:15:06.97,0:15:09.81,Default,,0,0,0,,I HOPE WE\NFIND THE OTHERS... SOON.
+Dialogue: 0,0:15:09.97,0:15:11.17,Default,,0,0,0,,SHH. NO TALKING.
+Dialogue: 0,0:15:11.33,0:15:13.53,Default,,0,0,0,,THE GROUND\NIS VERY UNSTABLE HERE.
+Dialogue: 0,0:15:18.29,0:15:20.41,Default,,0,0,0,,LOOK. STARFIRE, I--AAH!
+Dialogue: 0,0:15:22.37,0:15:25.09,Default,,0,0,0,,AAH!
+Dialogue: 0,0:15:25.25,0:15:26.21,Default,,0,0,0,,UH!
+Dialogue: 0,0:15:29.01,0:15:29.97,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:15:30.69,0:15:31.73,Default,,0,0,0,,UH...
+Dialogue: 0,0:15:34.17,0:15:35.49,Default,,0,0,0,,STARFIRE, LOOK.
+Dialogue: 0,0:15:35.65,0:15:38.37,Default,,0,0,0,,IT'S NOT THAT I DON'T LIKE YOU.\NIT'S THAT--
+Dialogue: 0,0:15:38.89,0:15:42.05,Default,,0,0,0,,IT IS THAT YOU DO NOT LIKE ME\NAS A FRIEND WHO IS A GIRL.
+Dialogue: 0,0:15:44.85,0:15:46.09,Default,,0,0,0,,I DON'T THINK YOU UNDERSTAND.
+Dialogue: 0,0:15:46.41,0:15:48.13,Default,,0,0,0,,ON OUR PLANET,\N"GIRLFRIEND" MEANS--
+Dialogue: 0,0:15:48.29,0:15:51.53,Default,,0,0,0,,A FEMALE WITH WHOM YOU HAVE A\NPLEASANT AND SPECIAL ASSOCIATION,
+Dialogue: 0,0:15:51.69,0:15:53.61,Default,,0,0,0,,INCLUDING THE SHARING\NOF ENJOYABLE RECREATION
+Dialogue: 0,0:15:53.77,0:15:56.89,Default,,0,0,0,,AND OCCASIONALLY THE BUYING OF\NBOUNTIFUL FLORAL ARRANGEMENTS.
+Dialogue: 0,0:15:57.49,0:15:59.69,Default,,0,0,0,,OK, MAYBE YOU DO UNDERSTAND.
+Dialogue: 0,0:16:00.13,0:16:02.33,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:16:05.25,0:16:06.21,Default,,0,0,0,,[RUMBUNG]
+Dialogue: 0,0:16:06.37,0:16:07.17,Default,,0,0,0,,OH!
+Dialogue: 0,0:16:07.57,0:16:09.73,Default,,0,0,0,,UH! AAH!
+Dialogue: 0,0:16:10.17,0:16:10.93,Default,,0,0,0,,ROBIN!
+Dialogue: 0,0:16:11.53,0:16:12.45,Default,,0,0,0,,STARFIRE!
+Dialogue: 0,0:16:12.57,0:16:14.81,Default,,0,0,0,,UH! AHH!
+Dialogue: 0,0:16:20.81,0:16:22.37,Default,,0,0,0,,STARFIRE! FLY!
+Dialogue: 0,0:16:23.09,0:16:24.45,Default,,0,0,0,,00H!
+Dialogue: 0,0:16:24.69,0:16:25.85,Default,,0,0,0,,ICANNOT!
+Dialogue: 0,0:16:26.25,0:16:27.09,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:16:27.57,0:16:30.21,Default,,0,0,0,,AAH!
+Dialogue: 0,0:16:50.37,0:16:52.53,Default,,0,0,0,,WHOA! CAREFUL!\NYOU'LL STRIP THE GEARS.
+Dialogue: 0,0:16:52.69,0:16:53.89,Default,,0,0,0,,MY BAD.
+Dialogue: 0,0:16:58.17,0:16:59.89,Default,,0,0,0,,[GRINDING]
+Dialogue: 0,0:17:01.29,0:17:03.17,Default,,0,0,0,,{\i1}LOOK. THIS ISN'T\NROCKET SCIENCE.{\i0}
+Dialogue: 0,0:17:03.61,0:17:05.89,Default,,0,0,0,,{\i1}OK. SO IT IS ROCKET SCIENCE,\NBUT IT'S NOT THAT HARD.{\i0}
+Dialogue: 0,0:17:06.05,0:17:09.49,Default,,0,0,0,,LOOK. lT'D BE A LOT EASIER IF YOU'D\NSTOP YELLING AT ME IN TECHNO LINGO.
+Dialogue: 0,0:17:13.69,0:17:15.41,Default,,0,0,0,,JUST EASE UP\NON THE CYLINDER BYPASS
+Dialogue: 0,0:17:15.57,0:17:17.49,Default,,0,0,0,,AND GIVE A LITTLE GAS\NTO THE TURBO.
+Dialogue: 0,0:17:19.77,0:17:20.53,Default,,0,0,0,,YAAH!
+Dialogue: 0,0:17:21.05,0:17:23.85,Default,,0,0,0,,GAAH!\NENGAGE THE THRUSTER MECHANISM.
+Dialogue: 0,0:17:24.21,0:17:26.37,Default,,0,0,0,,YEAH. UM, OOH, UH...
+Dialogue: 0,0:17:28.69,0:17:31.17,Default,,0,0,0,,PULL THE RED CANDY CANE\NTHINGAMAWHOSIT NOW!
+Dialogue: 0,0:17:36.05,0:17:39.73,Default,,0,0,0,,-AAH!\N-AAH!
+Dialogue: 0,0:17:48.25,0:17:51.05,Default,,0,0,0,,STARFIRE,\NWHAT HAPPENED BACK THERE?
+Dialogue: 0,0:17:51.57,0:17:52.53,Default,,0,0,0,,WHY COULDN'T YOU FLY?
+Dialogue: 0,0:17:52.73,0:17:55.85,Default,,0,0,0,,TAMARANIAN POWERS ARE INCLINED\NBY OUR EMOTIONS.
+Dialogue: 0,0:17:56.01,0:17:58.93,Default,,0,0,0,,SO THE WAY YOU FEEL\NAFFECTS YOUR ABILITY TO FLY.
+Dialogue: 0,0:17:59.09,0:18:02.17,Default,,0,0,0,,AND RIGHT NOW,\NI FEEL UNFAMILIAR CONFUSION.
+Dialogue: 0,0:18:02.53,0:18:05.25,Default,,0,0,0,,BUT WE FACED DANGER BEFORE\NWITHOUT YOUR POWERS FAILING.
+Dialogue: 0,0:18:05.69,0:18:08.33,Default,,0,0,0,,IT IS NOT DANGER\NTHAT CONFUSES ME, ROBIN.
+Dialogue: 0,0:18:08.53,0:18:12.77,Default,,0,0,0,,IT IS YOU.\NI DO NOT UNDERSTAND US.
+Dialogue: 0,0:18:14.37,0:18:17.05,Default,,0,0,0,,EVER SINCE CYBORG\NSAID "THE GIRLFRIEND,"
+Dialogue: 0,0:18:17.21,0:18:18.97,Default,,0,0,0,,THINGS ARE DIFFERENT BETWEEN US.
+Dialogue: 0,0:18:19.25,0:18:22.25,Default,,0,0,0,,IT'S JUST A MISUNDERSTANDING.\NEVERYTHING'S OK.
+Dialogue: 0,0:18:22.45,0:18:24.33,Default,,0,0,0,,EVERYTHING IS NOT OK.
+Dialogue: 0,0:18:25.25,0:18:26.57,Default,,0,0,0,,WE ARE NOT OK.
+Dialogue: 0,0:18:26.73,0:18:28.77,Default,,0,0,0,,I FEAR WE WILL NEVER\NBE OK AGAIN,
+Dialogue: 0,0:18:28.89,0:18:31.25,Default,,0,0,0,,AND YOU WILL NOT TELL ME\NHOW YOU FEEL.
+Dialogue: 0,0:18:31.69,0:18:34.29,Default,,0,0,0,,UH, I'M NOT VERY GOOD AT THAT.
+Dialogue: 0,0:18:35.33,0:18:38.37,Default,,0,0,0,,DO EARTH BOYS COME\NWITH SOME KIND OF MANUAL, THEN?
+Dialogue: 0,0:18:38.97,0:18:40.41,Default,,0,0,0,,THAT WOULD MAKE THINGS EASIER.
+Dialogue: 0,0:18:41.49,0:18:44.05,Default,,0,0,0,,HOW AM I TO KNOW\NWHAT YOU THINK ABOUT ME?
+Dialogue: 0,0:18:44.41,0:18:49.73,Default,,0,0,0,,STARFIRE, I THINK,\NUH, IT'S AWESOME
+Dialogue: 0,0:18:50.01,0:18:51.81,Default,,0,0,0,,THE WAY YOU SHOOT STARBOLTS.
+Dialogue: 0,0:18:52.13,0:18:53.85,Default,,0,0,0,,YES? AND?
+Dialogue: 0,0:18:54.01,0:18:56.97,Default,,0,0,0,,IT'S ALSO COOL\NTHAT YOU'RE BRAVE
+Dialogue: 0,0:18:57.13,0:18:58.69,Default,,0,0,0,,AND THE STRONGEST GIRL EVER.
+Dialogue: 0,0:18:59.09,0:19:02.21,Default,,0,0,0,,AND YOU DO NOT MIND HAVING\NA FRIEND WHO IS A GIRL?
+Dialogue: 0,0:19:02.37,0:19:04.37,Default,,0,0,0,,MIND IT? ACTUALLY, I KIND OF--
+Dialogue: 0,0:19:04.53,0:19:06.33,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:19:07.53,0:19:08.65,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:19:21.61,0:19:23.65,Default,,0,0,0,,AAH! UH! UH!
+Dialogue: 0,0:19:26.05,0:19:27.17,Default,,0,0,0,,RRGH!
+Dialogue: 0,0:19:34.25,0:19:35.29,Default,,0,0,0,,HAH! HAH HAH!
+Dialogue: 0,0:19:35.45,0:19:36.49,Default,,0,0,0,,RRAAH!
+Dialogue: 0,0:19:46.05,0:19:47.13,Default,,0,0,0,,HRAAH!
+Dialogue: 0,0:19:54.13,0:19:55.89,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:20:14.85,0:20:15.73,Default,,0,0,0,,[CLICK]
+Dialogue: 0,0:20:21.69,0:20:22.81,Default,,0,0,0,,LET'S FLY.
+Dialogue: 0,0:20:25.01,0:20:25.85,Default,,0,0,0,,BUT--
+Dialogue: 0,0:20:26.93,0:20:29.13,Default,,0,0,0,,AS LONG AS WE'RE TOGETHER,\NWE'LL BE OK.
+Dialogue: 0,0:20:30.53,0:20:32.09,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:20:48.13,0:20:49.37,Default,,0,0,0,,ROBIN.
+Dialogue: 0,0:20:53.33,0:20:54.49,Default,,0,0,0,,{\i1}AHEM.{\i0}
+Dialogue: 0,0:20:54.93,0:20:59.01,Default,,0,0,0,,AH! FRIENDS!\NIT IS GLORIOUS TO SEE YOU.
+Dialogue: 0,0:20:59.17,0:21:01.13,Default,,0,0,0,,ARE WE GONNA BE ABLE\NTO FLY HOME IN THAT?
+Dialogue: 0,0:21:01.41,0:21:03.93,Default,,0,0,0,,JUST MISSING A FEW PIECES,\NLIKE ME.
+Dialogue: 0,0:21:04.45,0:21:06.09,Default,,0,0,0,,SOMEBODY'S WAVING AT US...
+Dialogue: 0,0:21:07.85,0:21:08.93,Default,,0,0,0,,AND IT'S YOU!
+Dialogue: 0,0:21:11.49,0:21:13.29,Default,,0,0,0,,WELL, ALL RIGHT!
+Dialogue: 0,0:21:13.77,0:21:14.89,Default,,0,0,0,,YOU GUYS SEEN RAVEN?
+Dialogue: 0,0:21:15.13,0:21:17.37,Default,,0,0,0,,I HOPE SHE IS NOT\NSUFFERING THE ATROCITIES
+Dialogue: 0,0:21:17.53,0:21:18.97,Default,,0,0,0,,SO ABUNDANT ON THIS PLANET.
+Dialogue: 0,0:21:19.41,0:21:21.33,Default,,0,0,0,,UH! OHH!
+Dialogue: 0,0:21:21.81,0:21:24.13,Default,,0,0,0,,UHH! OOH...
+Dialogue: 0,0:21:24.29,0:21:27.21,Default,,0,0,0,,MMM...NOW A LITTLE TO THE LEFT.
+Dialogue: 0,0:21:27.37,0:21:28.41,Default,,0,0,0,,[AUENS]\NLEFT!
+Dialogue: 0,0:21:28.57,0:21:30.25,Default,,0,0,0,,SHA LA!
+Dialogue: 0,0:21:30.41,0:21:32.29,Default,,0,0,0,,MMM...
+Dialogue: 0,0:21:33.77,0:21:35.65,Default,,0,0,0,,{\i1}[ALIENS]\NMMM!{\i0}
+Dialogue: 0,0:21:35.81,0:21:37.61,Default,,0,0,0,,{\i1}SHA LA!{\i0}
+Dialogue: 0,0:21:51.33,0:21:54.01,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S... N'
+Dialogue: 0,0:21:54.17,0:21:55.57,Default,,0,0,0,,{\i1}H' TEEN TITANS... N'{\i0}
+Dialogue: 0,0:21:55.73,0:21:56.81,Default,,0,0,0,,{\i1}IJ' LET'S GO IJ'{\i0}
+Dialogue: 0,0:21:57.01,0:21:59.65,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S... N'
+Dialogue: 0,0:21:59.81,0:22:01.09,Default,,0,0,0,,{\i1}H' TEEN TITANS... N'{\i0}
+Dialogue: 0,0:22:01.25,0:22:02.21,Default,,0,0,0,,{\i1}IJ' LET'S GO IJ'{\i0}
+Dialogue: 0,0:22:02.37,0:22:05.13,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:05.29,0:22:06.81,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:22:06.97,0:22:08.25,Default,,0,0,0,,{\i1}IJ' LET'S GO IJ'{\i0}
